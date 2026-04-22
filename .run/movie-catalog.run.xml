@@ -1,9 +1,0 @@
-<component name="ProjectRunConfigurationManager">
-  <configuration default="false" name="movie-catalog" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" singleton="false">
-    <module name="movie-catalog.main" />
-    <option name="SPRING_BOOT_MAIN_CLASS" value="com.truth.movie_catalog.MovieCatalogApplication" />
-    <method v="2">
-      <option name="Make" enabled="true" />
-    </method>
-  </configuration>
-</component>
